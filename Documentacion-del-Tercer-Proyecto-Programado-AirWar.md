@@ -110,7 +110,9 @@
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Captura%20de%20pantalla%20de%202019-06-17%2009-50-34.png)
 
 
-  Diagrama de clases del paquete Sprites
+_  Diagrama de clases del paquete Sprites_
+
+***
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Airport.png)
 
@@ -124,7 +126,9 @@
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
 
-  Diagrama de clases del paquete Logic
+_  Diagrama de clases del paquete Logic_
+
+***
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Controller.png)
 
@@ -134,7 +138,7 @@
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Logic.png)
 
-  *Diagrama de clases del paquete GUI*
+_  *Diagrama de clases del paquete GUI*_
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/GameWindow.png)
 
