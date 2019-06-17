@@ -103,55 +103,6 @@
       | Crear la ventana de juego                                    | Cálculo de los pesos de las rutas                            |
       | Mostrar la ruta tomada por el avión en la pantalla           | Pedir al usuario la cantidad de aeropuertos a generar        |
 
- **Diagrama de clases**
-
-
-  *Diagrama de clases del paquete Structures* 
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Captura%20de%20pantalla%20de%202019-06-17%2009-50-34.png)
-
-
-
-*Diagrama de clases del paquete Sprites*
-
-***
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Airport.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Battery.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Missile.png)
-
-[](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Plane.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Sprite.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
-
-
-*Diagrama de clases del paquete Logic*
-
-
-***
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Controller.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputHandler.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Collision.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Logic.png)
-
-*Diagrama de clases del paquete GUI*
-
-***
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/GameWindow.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputConfigurator.png)
-
-![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Gui.png)
-
 - **Descripción de las estructuras de datos desarrolladas**
 
   Se utilizo como estructura de datos listas enlazadas simple, las cuales consisten en el almacenamiento de nodos. Esta se utilizo en el almacenamiento de aeropuertos creados, también para los misiles.
