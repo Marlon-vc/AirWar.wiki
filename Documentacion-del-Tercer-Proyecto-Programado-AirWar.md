@@ -112,7 +112,7 @@
 
 
 
-Diagrama de clases del paquete Sprites
+*Diagrama de clases del paquete Sprites*
 
 ***
 
@@ -129,7 +129,8 @@ Diagrama de clases del paquete Sprites
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
 
 
-Diagrama de clases del paquete Logic
+*Diagrama de clases del paquete Logic*
+
 
 ***
 
