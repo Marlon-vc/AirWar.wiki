@@ -103,14 +103,16 @@
       | Crear la ventana de juego                                    | Cálculo de los pesos de las rutas                            |
       | Mostrar la ruta tomada por el avión en la pantalla           | Pedir al usuario la cantidad de aeropuertos a generar        |
 
-- **Diagrama de clases**
+ **Diagrama de clases**
+
 
   *Diagrama de clases del paquete Structures* 
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Captura%20de%20pantalla%20de%202019-06-17%2009-50-34.png)
 
 
-_  Diagrama de clases del paquete Sprites_
+
+Diagrama de clases del paquete Sprites
 
 ***
 
@@ -126,7 +128,8 @@ _  Diagrama de clases del paquete Sprites_
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
 
-_  Diagrama de clases del paquete Logic_
+
+Diagrama de clases del paquete Logic
 
 ***
 
@@ -138,7 +141,9 @@ _  Diagrama de clases del paquete Logic_
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Logic.png)
 
-_  *Diagrama de clases del paquete GUI*_
+*Diagrama de clases del paquete GUI*
+
+***
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/GameWindow.png)
 
@@ -166,3 +171,4 @@ Dependencia de las tareas entre compañeros.
 
 
   
+***
