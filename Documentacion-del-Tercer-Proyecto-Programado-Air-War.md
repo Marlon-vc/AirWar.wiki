@@ -106,39 +106,37 @@
 - **Diagrama de clases**
 
   *Diagrama de clases del paquete Structures* 
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Captura%20de%20pantalla%20de%202019-06-17%2009-50-34.png)
 
-  ![](/home/hazel/Imágenes/Captura de pantalla de 2019-06-17 09-50-34.png)
 
   Diagrama de clases del paquete Sprites
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Airport.png)
 
-  ![](/home/hazel/Imágenes/Airport.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Battery.png)
 
-  ![Battery](/home/hazel/Imágenes/Battery.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Missile.png)
 
-  ![Missile](/home/hazel/Imágenes/Missile.png)
+[](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Plane.png)
 
-  ![Plane](/home/hazel/Imágenes/Plane.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Sprite.png)
 
-  ![Sprite](/home/hazel/Imágenes/Sprite.png)
-
-  ![](/home/hazel/Imágenes/Package Sprites.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
 
   Diagrama de clases del paquete Logic
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Controller.png)
 
-  ![](/home/hazel/Imágenes/Collision.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputHandler.png)
 
-  ![Controller](/home/hazel/Imágenes/Controller.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Collision.png)
 
-  ![Ruta](/home/hazel/Imágenes/Ruta.png)
-
-  ![InputHandler](/home/hazel/Imágenes/InputHandler.png)
-
-  ![Package Logic](/home/hazel/Imágenes/Package Logic.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Logic.png)
 
   *Diagrama de clases del paquete GUI*
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/GameWindow.png)
 
-  ![Package Gui](/home/hazel/Imágenes/Package Gui.png)
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputConfigurator.png)
 
+![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Gui.png)
 - **Descripción de las estructuras de datos desarrolladas**
 
   Se utilizo como estructura de datos listas enlazadas simple, las cuales consisten en el almacenamiento de nodos. Esta se utilizo en el almacenamiento de aeropuertos creados, tambien para los misiles.
@@ -152,5 +150,9 @@
   
 
 - **Problemas encontrados en forma de bugs de github:** **En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.**
+Hay mucha informacion sobre las estructuras necesarias (grafos) pero se requiere mucho tiempo para poder aplicarlas.
+
+Dependencia de las tareas entre compañeros. 
+
 
   
