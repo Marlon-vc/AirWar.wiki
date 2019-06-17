@@ -106,10 +106,12 @@
 - **Diagrama de clases**
 
   *Diagrama de clases del paquete Structures* 
+
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Captura%20de%20pantalla%20de%202019-06-17%2009-50-34.png)
 
 
   Diagrama de clases del paquete Sprites
+
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Airport.png)
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Battery.png)
@@ -123,6 +125,7 @@
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Sprites.png)
 
   Diagrama de clases del paquete Logic
+
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Controller.png)
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputHandler.png)
@@ -132,25 +135,28 @@
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Logic.png)
 
   *Diagrama de clases del paquete GUI*
+
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/GameWindow.png)
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/InputConfigurator.png)
 
 ![](https://github.com/Marlon-vc/AirWar/blob/master/res/Diagramas%20de%20clase/Package%20Gui.png)
+
 - **Descripción de las estructuras de datos desarrolladas**
 
-  Se utilizo como estructura de datos listas enlazadas simple, las cuales consisten en el almacenamiento de nodos. Esta se utilizo en el almacenamiento de aeropuertos creados, tambien para los misiles.
+  Se utilizo como estructura de datos listas enlazadas simple, las cuales consisten en el almacenamiento de nodos. Esta se utilizo en el almacenamiento de aeropuertos creados, también para los misiles.
 
-  Para el manejo de grafos se utilizo una matriz de adyacencia la cual nos permite representar los nodos del grafo. Las matrices de adyacencia son unicas para cada grafo. 
+  Para el manejo de grafos se utilizo una matriz de adyacencia la cual nos permite representar los nodos del grafo. Las matrices de adyacencia son únicas para cada grafo. 
 
 - **Descripción detallada de los algoritmos desarrollados**
 
-  Para calcular la ruta optima se utlizo el algoritmo de Floyd-Warshall el cual con la matriz de adyacencia nos permite analizar el grafo para encontrar el camino mínimo. 
+  Para calcular la ruta optima se utilizo el algoritmo de Floyd-Warshall el cual con la matriz de adyacencia nos permite analizar el grafo para encontrar el camino mínimo. 
 
   
 
 - **Problemas encontrados en forma de bugs de github:** **En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.**
-Hay mucha informacion sobre las estructuras necesarias (grafos) pero se requiere mucho tiempo para poder aplicarlas.
+
+Hay mucha información sobre las estructuras necesarias (grafos) pero se requiere mucho tiempo para poder aplicarlas.
 
 Dependencia de las tareas entre compañeros. 
 
