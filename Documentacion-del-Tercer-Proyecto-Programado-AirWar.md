@@ -166,7 +166,6 @@
 
 - **Problemas encontrados en forma de bugs de github:** **En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.**
 
-Hay mucha información sobre las estructuras necesarias (grafos) pero se requiere mucho tiempo para poder aplicarlas.
 
   
 ***
