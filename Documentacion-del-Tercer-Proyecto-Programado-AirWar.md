@@ -168,8 +168,5 @@
 
 Hay mucha información sobre las estructuras necesarias (grafos) pero se requiere mucho tiempo para poder aplicarlas.
 
-Dependencia de las tareas entre compañeros. 
-
-
   
 ***
